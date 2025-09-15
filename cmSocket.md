@@ -4,14 +4,7 @@
 Um **socket** é um ponto de comunicação entre dois programas através de uma rede (TCP ou UDP).  
 No Java, podemos usar:
 - `ServerSocket` → para criar o **servidor**.  
-- `Socket` → para o **cliente**.  
-
----
-
-## 🔧 Pré-requisitos
-- **Java JDK** instalado.  
-- Editor de código (VS Code, IntelliJ, Eclipse, etc).  
-- Conhecimento básico de Java.  
+- `Socket` → para o **cliente**.    
 
 ---
 
