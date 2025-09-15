@@ -1,26 +1,28 @@
-📌 O que é um Socket?
+# 🔌 Tutorial: Criando um Socket em Java
 
-Um socket é um ponto de comunicação entre dois programas através de uma rede (TCP ou UDP).
-No Java, podemos usar ServerSocket para criar o servidor e Socket para o cliente.
+## 📌 O que é um Socket?
+Um **socket** é um ponto de comunicação entre dois programas através de uma rede (TCP ou UDP).  
+No Java, podemos usar:
+- `ServerSocket` → para criar o **servidor**.  
+- `Socket` → para o **cliente**.  
 
-🔧 Pré-requisitos
+---
 
-Ter o JDK instalado (Java Development Kit).
+## 🔧 Pré-requisitos
+- **Java JDK** instalado.  
+- Editor de código (VS Code, IntelliJ, Eclipse, etc).  
+- Conhecimento básico de Java.  
 
-Editor de código (Eclipse, IntelliJ ou VS Code).
+---
 
-Conhecimentos básicos de Java.
-
-🖥️ Criando o Servidor (ServerSocket)
+## 🖥️ Servidor (ServerSocket)
 
 O servidor:
+1. Cria um `ServerSocket` escutando em uma porta.  
+2. Aguarda conexões de clientes.  
+3. Se conecta e troca mensagens.  
 
-Cria um ServerSocket escutando em uma porta.
-
-Aguarda conexões de clientes.
-
-Se conecta e troca mensagens.
-
+```java
 // Arquivo: Servidor.java
 import java.io.*;
 import java.net.*;
@@ -56,9 +58,7 @@ public class Servidor {
         }
     }
 }
-
-💻 Criando o Cliente (Socket)
-
+💻 Cliente (Socket)
 O cliente:
 
 Cria um Socket e conecta ao servidor.
@@ -67,6 +67,8 @@ Envia uma mensagem.
 
 Recebe resposta.
 
+java
+Copiar código
 // Arquivo: Cliente.java
 import java.io.*;
 import java.net.*;
@@ -97,42 +99,31 @@ public class Cliente {
         }
     }
 }
-
 ▶️ Como Executar
-
-Compile os arquivos:
-
+1. Compile os arquivos:
+bash
+Copiar código
 javac Servidor.java Cliente.java
-
-
-Primeiro, rode o servidor:
-
+2. Rode o servidor primeiro:
+bash
+Copiar código
 java Servidor
-
-
-Depois, rode o cliente em outro terminal:
-
+3. Em outro terminal, rode o cliente:
+bash
+Copiar código
 java Cliente
-
 ✅ Saída esperada
-
 Servidor:
 
+yaml
+Copiar código
 Servidor iniciado na porta 12345
 Cliente conectado: /127.0.0.1
 Mensagem recebida: Olá servidor, aqui é o cliente!
 Conexão encerrada.
-
-
 Cliente:
 
+arduino
+Copiar código
 Conectado ao servidor.
 Resposta do servidor: Olá cliente! Mensagem recebida com sucesso.
-
-⚡ Melhorias possíveis
-
-Implementar comunicação contínua em loop.
-
-Usar Threads para permitir múltiplos clientes conectados ao mesmo tempo.
-
-Criar um chat simples com entrada pelo teclado.
